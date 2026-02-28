@@ -1,0 +1,18 @@
+{
+  "name": "my-popebot",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup": "thepopebot setup",
+    "setup-telegram": "thepopebot setup-telegram"
+  },
+  "dependencies": {
+    "thepopebot": "^1.2.71",
+    "next": "15.1.6",
+    "next-auth": "5.0.0-beta.30",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  }
+}
